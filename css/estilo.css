@@ -170,6 +170,23 @@ h2 {
     margin-bottom: 0;
 }
 
+.cabecera-proyecto {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.estado {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--color-acento);
+    border: 1px solid var(--color-acento);
+    padding: 0.125rem 0.625rem;
+    border-radius: 999px;
+}
+
 .etiquetas {
     display: flex;
     flex-wrap: wrap;
@@ -220,6 +237,41 @@ h2 {
     padding: 0.5rem 1rem;
     border-radius: 999px;
     font-weight: 500;
+}
+
+/* Contacto */
+#contacto>p {
+    color: var(--color-secundario);
+    margin-bottom: 1.5rem;
+}
+
+.lista-contacto {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.lista-contacto a {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+    background-color: var(--color-superficie);
+    padding: 1rem 1.25rem;
+    border-radius: var(--radio);
+    border-left: 3px solid var(--color-acento-verde);
+    overflow-wrap: anywhere;
+    transition: background-color 0.2s ease;
+}
+
+.lista-contacto a:hover {
+    background-color: var(--color-superficie-verde);
+}
+
+.etiqueta-contacto {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-secundario);
 }
 
 /* ===== FOOTER ===== */
@@ -278,5 +330,9 @@ footer {
 
     #proyectos h2 {
         grid-column: 1 / -1;
+    }
+
+    .lista-contacto {
+        grid-template-columns: repeat(3, 1fr);
     }
 }
